@@ -1,0 +1,6 @@
+@ThinkB.Invoice_HostAddress = http://localhost:5222
+
+GET {{ThinkB.Invoice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
